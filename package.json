@@ -1,0 +1,15 @@
+{
+  "name": "fusebell-demo-dependency",
+  "version": "1.0.2",
+  "description": "Harmless demo package of Fusebell. One of its releases comes from another repository on purpose.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/taqume/fusebell-other-repo.git"
+  },
+  "type": "module",
+  "exports": "./index.js",
+  "files": [
+    "index.js"
+  ]
+}
